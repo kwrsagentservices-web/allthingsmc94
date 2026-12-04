@@ -21,3 +21,4 @@ To add, move, rename or remove a link or category, edit `resources.json` and pus
 - Keep the JSON valid (commas between entries, none after the last one). Check it before pushing.
 - Never put passwords, client information or private documents in this repository. It is public.
 - After a change, tell the person what was added and where it appears on the site.
+- Christmas decor (lights, snow, Santa hat, holiday taglines) turns on automatically from Dec 1 to Jan 6 and off again after. To change the dates, edit `isXmas()` in `index.html`.
