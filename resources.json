@@ -12,7 +12,7 @@
     {"id": "mc", "name": "Our market center", "desc": "Leadership, rooms, meetings and updates.", "icon": "users", "color": "red"}
   ],
   "resources": [
-    {"id": "flex-mlz-tips", "cat": "command", "title": "FLEX MLZ QUICK TIPS", "url": "https://drive.google.com/drive/folders/1_zm__S6XfUs6LhnlDg1ecQPubw2jBWSk?usp=sharing", "featured": true, "new": true},
+    {"id": "flex-mlz-tips", "cat": "command", "title": "FLEX MLS QUICK TIPS", "url": "https://drive.google.com/drive/folders/1_zm__S6XfUs6LhnlDg1ecQPubw2jBWSk?usp=sharing", "featured": true, "new": true},
     {"id": "cmd-workflow", "cat": "workflow", "title": "Workflow in Command: Step 1: Create Contact, Step 2: Create Opportunity, Step 3: Launch Checklist, Step 4: Upload Docs", "url": "https://drive.google.com/drive/folders/1ixH6lBjLbmvnrZ_6h_i0tuJl4wGTZGC7?usp=sharing", "new": true},
     {"id": "stp-clerk-login", "cat": "clerk", "title": "How to log into the new St. Tammany Parish Clerk of Court site", "url": "https://drive.google.com/file/d/1pROClfHuFITEoi-E45m80RV5x4S4_bXG/view", "note": "Step-by-step guide for the clerk of court's new website.", "new": true},
     {"id": "clerk-links-logins", "cat": "clerk", "title": "Clerk of Court links and logins", "url": "https://canva.link/64y77jfm0km4el4"},
