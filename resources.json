@@ -1,6 +1,6 @@
 {
   "categories": [
-    {"id": "flexmls", "name": "Flex MLS Quick Tips", "desc": "Quick tips for getting around Flex MLS.", "icon": "bolt", "color": "amber"},
+    {"id": "flexmls", "name": "Flex MLS Quick Tips", "desc": "Quick tips for getting around Flex MLS.", "icon": "bolt", "color": "amber", "url": "https://drive.google.com/drive/folders/1_zm__S6XfUs6LhnlDg1ecQPubw2jBWSk?usp=sharing"},
     {"id": "clerk", "name": "Clerk of Court", "desc": "Record search, logins and how to get in.", "icon": "key", "color": "blue"},
     {"id": "forms", "name": "Forms and leases", "desc": "Form libraries, page-by-page videos and applications.", "icon": "file", "color": "amber"},
     {"id": "commission", "name": "Commission tab", "desc": "How to submit and read your commission tab.", "icon": "dollar", "color": "green"},

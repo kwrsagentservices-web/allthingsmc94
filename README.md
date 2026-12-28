@@ -22,3 +22,5 @@ To add, move, rename or remove a link or category, edit `resources.json` and pus
 - Never put passwords, client information or private documents in this repository. It is public.
 - After a change, tell the person what was added and where it appears on the site.
 - Seasonal decor switches itself on and off: Christmas (lights, snow, Santa hat) Dec 1 to Dec 25, then a New Year theme (dark blue, stars, confetti, party hat) Dec 26 to Jan 6. To change the dates, edit `isXmas()` and the small script at the top of `index.html`.
+
+- A category can have an optional `url`. Its home tile then opens that link directly in a new tab instead of a folder page (used for Flex MLS Quick Tips).

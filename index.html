@@ -523,12 +523,12 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
       h('h2', { class: 'label', text: 'Browse by topic' }),
       h('div', { class: 'folders' }, state.categories.map(function (c) {
         var n = state.resources.filter(function (r) { return inCat(r, c.id); }).length;
-        return h('a', { class: 'folder' + (c.color ? ' c-' + c.color : ''), href: '#c-' + c.id },
-          h('span', { class: 'tab', text: n + (n === 1 ? ' link' : ' links') }),
+        return h('a', Object.assign({ class: 'folder' + (c.color ? ' c-' + c.color : ''), href: c.url || '#c-' + c.id }, c.url ? { target: '_blank', rel: 'noopener' } : {}),
+          h('span', { class: 'tab', text: c.url ? 'Videos' : n + (n === 1 ? ' link' : ' links') }),
           icon(c.icon),
           h('h2', { text: c.name }),
           c.desc ? h('p', { text: c.desc }) : null,
-          h('span', { class: 'go', text: 'Open the folder →' }));
+          h('span', { class: 'go', text: c.url ? 'Watch the videos →' : 'Open the folder →' }));
       }))));
     return box;
   }
