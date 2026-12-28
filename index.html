@@ -16,9 +16,9 @@
 <style>
 /* Layout: an agent resource hub shaped like a filing cabinet. Category "folders" on the home view, tap one to open its list, search across everything. */
 :root {
-  color-scheme: light dark;
-  --bg: #F2F5F8;
-  --surface: #FFFFFF;
+  color-scheme: light;
+  --bg: #FFFFFF;
+  --surface: #F7F9FC;
   --ink: #0F1B2D;
   --muted: #5A6778;
   --line: #D5DCE4;
@@ -31,30 +31,8 @@
   --font-display: "Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
   --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0B1420; --surface: #121E2D; --ink: #E9EEF4; --muted: #9AA8B9;
-    --line: #243447; --accent: #FF000D; --accent-text: #FF5A63; --accent-ink: #FFFFFF; --focus: #7FB0FF;
-    --red: #FF3340; --blue: #5B9DFF; --green: #3DD68C; --amber: #FFB020; --purple: #B58CFF;
-    --teal: #35C9D6; --pink: #FF6FB1; --orange: #FF8A3D; --indigo: #8C86FF;
-  }
-}
-/* New Year theme: dark blues, gold and stars. Switches on Dec 26 to Jan 6 (see the script in the head). */
-:root.ny {
-  --bg: #070E2A; --surface: #0F1A45; --ink: #EAF0FF; --muted: #9DB0E0; --line: #23336E;
-  --accent: #335CF0; --accent-text: #8FB1FF; --accent-ink: #FFFFFF; --focus: #FFD54A;
-  --red: #FF3340; --blue: #5B9DFF; --green: #3DD68C; --amber: #FFB020; --purple: #B58CFF;
-  --teal: #35C9D6; --pink: #FF6FB1; --orange: #FF8A3D; --indigo: #8C86FF;
-  color-scheme: dark;
-}
-.ny body {
-  background-image:
-    radial-gradient(circle 1.5px at 30px 40px, rgba(255, 255, 255, .6), transparent),
-    radial-gradient(circle 1px at 120px 110px, rgba(255, 255, 255, .45), transparent),
-    radial-gradient(circle 1.5px at 170px 30px, rgba(255, 213, 74, .55), transparent),
-    radial-gradient(circle 1px at 70px 160px, rgba(143, 177, 255, .6), transparent);
-  background-size: 210px 190px;
-}
+/* New Year theme: blue accents (the page itself stays white). Switches on Dec 26 to Jan 6 (see the script in the head). */
+:root.ny { --accent: #1D3FD6; --accent-text: #1D3FD6; --accent-ink: #FFFFFF; --focus: #FFB020; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {

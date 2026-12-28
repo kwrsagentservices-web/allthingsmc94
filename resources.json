@@ -1,12 +1,12 @@
 {
   "categories": [
+    {"id": "flexmls", "name": "Flex MLS Quick Tips", "desc": "Quick tips for getting around Flex MLS.", "icon": "bolt", "color": "amber"},
     {"id": "clerk", "name": "Clerk of Court", "desc": "Record search, logins and how to get in.", "icon": "key", "color": "blue"},
     {"id": "forms", "name": "Forms and leases", "desc": "Form libraries, page-by-page videos and applications.", "icon": "file", "color": "amber"},
     {"id": "commission", "name": "Commission tab", "desc": "How to submit and read your commission tab.", "icon": "dollar", "color": "green"},
     {"id": "lonewolf", "name": "Lone Wolf", "desc": "Transaction software guides and how-to videos.", "icon": "laptop", "color": "indigo"},
     {"id": "command", "name": "Command and KW app", "desc": "How-to videos for KW Command and the KW app.", "icon": "play", "color": "purple"},
     {"id": "workflow", "name": "Workflow in Command", "desc": "Step by step: create a contact, create an opportunity, launch the checklist and upload docs.", "icon": "workflow", "color": "blue"},
-    {"id": "flexmls", "name": "Flex MLS Quick Tips", "desc": "Quick tips for getting around Flex MLS.", "icon": "bolt", "color": "amber"},
     {"id": "clients", "name": "Client consultations", "desc": "Listing and buyer presentations, plus marketing assets.", "icon": "house", "color": "teal"},
     {"id": "design", "name": "Design assets", "desc": "Canva presentations and market center logos.", "icon": "palette", "color": "pink"},
     {"id": "classes", "name": "Classes and calendar", "desc": "Training calendar, RSVPs and the real estate school.", "icon": "calendar", "color": "orange"},
